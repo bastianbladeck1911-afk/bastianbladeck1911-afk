@@ -34,7 +34,7 @@ Ein persönlicher KI-Assistent, der nicht nur antwortet, sondern **handelt**:
 | Projekt | Worum es geht |
 |---|---|
 | **Nova-Server** | Das Gehirn hinter der App: Agenten, Routinen, Push, Tresor |
-| **Vereins-App & Website** | App und Webauftritt für meinen Tischtennisverein |
+| **Vereins-App & Website** | App und Webauftritt für meinen Verein |
 | **Trading Lab** | Experimente mit Daten und Strategien |
 
 <sub>Die meisten Projekte sind privat – Nova ist öffentlich einsehbar.</sub>
